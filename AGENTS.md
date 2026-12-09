@@ -5,7 +5,7 @@ Next.js + React + TypeScript で構築された静的サイト（`next build` �
 
 ## 技術スタック
 
-- **フロントエンド**: Next.js 16.4 + React 19.3 + TypeScript + Tailwind CSS v4
+- **フロントエンド**: Next.js 16.5 + React 19.3 + TypeScript + Tailwind CSS v4
   - React Compiler 有効（`reactCompiler: true`・Rust 版 `experimental.turbopackRustReactCompiler`）。導出値のメモ化は Compiler に委ね、手動 `useMemo`/`useCallback` は書かない。react-hooks 系ルールの eslint-disable は Compiler の最適化拒否（Suppression skip）を招くため禁止
 - **状態管理**: Zustand + localStorage（フィルター・お気に入り・選択日付の永続化）
 - **データ生成**: TypeScript スクリプト（`scripts/`、tsx で実行）
@@ -126,3 +126,11 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->
